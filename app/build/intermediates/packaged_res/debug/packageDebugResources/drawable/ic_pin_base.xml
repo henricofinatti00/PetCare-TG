@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- corpo do pin (cor feita no código) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="30dp"
+    android:viewportWidth="24"
+    android:viewportHeight="30">
+    <path
+        android:fillColor="#FF000000"
+        android:pathData="M12,1C6.2,1 1.5,5.7 1.5,11.5c0,7.9 10.5,18 10.5,18s10.5,-10.1 10.5,-18C22.5,5.7 17.8,1 12,1z" />
+</vector>

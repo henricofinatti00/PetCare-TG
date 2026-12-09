@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/navVetInicio"
+        android:icon="@drawable/ic_nav_home"
+        android:title="Início" />
+
+    <item
+        android:id="@+id/navVetChats"
+        android:icon="@drawable/ic_nav_chat"
+        android:title="Chats" />
+
+    <item
+        android:id="@+id/navVetMapa"
+        android:icon="@drawable/ic_nav_mapa"
+        android:title="Mapa" />
+
+    <!-- Perfil fica na penúltima aba -->
+    <item
+        android:id="@+id/navVetPerfil"
+        android:icon="@drawable/ic_nav_perfil"
+        android:title="Perfil" />
+
+    <!-- Configurações fica na última aba -->
+    <item
+        android:id="@+id/navVetConfig"
+        android:icon="@drawable/ic_nav_config"
+        android:title="Config." />
+
+</menu>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.PetCare" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/blue_primary</item>
+        <item name="colorPrimaryDark">@color/blue_primary_dark</item>
+        <item name="colorAccent">@color/blue_accent</item>
+        <item name="android:windowBackground">@color/blue_light</item>
+        <item name="android:statusBarColor">@color/blue_primary_dark</item>
+
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+
+
+    <style name="DialogoPetCare" parent="Theme.MaterialComponents.Light.Dialog.Alert">
+        <item name="colorPrimary">@color/blue_primary</item>
+        <item name="colorAccent">@color/blue_primary</item>
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="buttonBarNegativeButtonStyle">@style/BotaoDialogoPetCare</item>
+        <item name="buttonBarPositiveButtonStyle">@style/BotaoDialogoPetCare</item>
+    </style>
+
+    <style name="BotaoDialogoPetCare" parent="Widget.MaterialComponents.Button.TextButton.Dialog">
+        <item name="android:textColor">@color/botao_texto_azul</item>
+    </style>
+
+    <style name="CircleImage">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+</resources>

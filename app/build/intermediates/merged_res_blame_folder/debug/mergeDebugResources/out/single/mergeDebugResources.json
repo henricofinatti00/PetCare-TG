@@ -1,0 +1,382 @@
+[
+    {
+        "merged": "com.example.petcare.app-debug-34:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "com.example.petcare.app-main-36:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.example.petcare.app-main-36:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/drawable_bg_chip.xml.flat",
+        "source": "com.example.petcare.app-main-36:/drawable/bg_chip.xml"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/layout_item_conversa.xml.flat",
+        "source": "com.example.petcare.app-main-36:/layout/item_conversa.xml"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/layout_fragment_perfil.xml.flat",
+        "source": "com.example.petcare.app-main-36:/layout/fragment_perfil.xml"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/layout_sheet_animais_chat.xml.flat",
+        "source": "com.example.petcare.app-main-36:/layout/sheet_animais_chat.xml"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/drawable_bg_chat_acao.xml.flat",
+        "source": "com.example.petcare.app-main-36:/drawable/bg_chat_acao.xml"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "com.example.petcare.app-main-36:/mipmap-mdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/drawable_bg_input_pill.xml.flat",
+        "source": "com.example.petcare.app-main-36:/drawable/bg_input_pill.xml"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/drawable_ic_local.xml.flat",
+        "source": "com.example.petcare.app-main-36:/drawable/ic_local.xml"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/layout_activity_chat.xml.flat",
+        "source": "com.example.petcare.app-main-36:/layout/activity_chat.xml"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/layout_activity_cadastro_clinica.xml.flat",
+        "source": "com.example.petcare.app-main-36:/layout/activity_cadastro_clinica.xml"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/drawable_ic_lock.xml.flat",
+        "source": "com.example.petcare.app-main-36:/drawable/ic_lock.xml"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "com.example.petcare.app-main-36:/mipmap-hdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/layout_activity_tutor_home.xml.flat",
+        "source": "com.example.petcare.app-main-36:/layout/activity_tutor_home.xml"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/drawable_ic_arrow_back.xml.flat",
+        "source": "com.example.petcare.app-main-36:/drawable/ic_arrow_back.xml"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/drawable_ic_relogio.xml.flat",
+        "source": "com.example.petcare.app-main-36:/drawable/ic_relogio.xml"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/drawable_bg_balao_minha.xml.flat",
+        "source": "com.example.petcare.app-main-36:/drawable/bg_balao_minha.xml"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/layout_activity_login.xml.flat",
+        "source": "com.example.petcare.app-main-36:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/color_chip_dia_fundo.xml.flat",
+        "source": "com.example.petcare.app-main-36:/color/chip_dia_fundo.xml"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/drawable_ic_nav_perfil.xml.flat",
+        "source": "com.example.petcare.app-main-36:/drawable/ic_nav_perfil.xml"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/drawable_ic_pet_placeholder.xml.flat",
+        "source": "com.example.petcare.app-main-36:/drawable/ic_pet_placeholder.xml"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/drawable_bg_chat_input.xml.flat",
+        "source": "com.example.petcare.app-main-36:/drawable/bg_chat_input.xml"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/layout_item_solicitacao_vinculo.xml.flat",
+        "source": "com.example.petcare.app-main-36:/layout/item_solicitacao_vinculo.xml"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/layout_activity_historico_orcamentos.xml.flat",
+        "source": "com.example.petcare.app-main-36:/layout/activity_historico_orcamentos.xml"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "com.example.petcare.app-main-36:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/layout_item_escolha_clinica.xml.flat",
+        "source": "com.example.petcare.app-main-36:/layout/item_escolha_clinica.xml"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/layout_fragment_vet_inicio.xml.flat",
+        "source": "com.example.petcare.app-main-36:/layout/fragment_vet_inicio.xml"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.example.petcare.app-main-36:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/drawable_bg_button_gradient.xml.flat",
+        "source": "com.example.petcare.app-main-36:/drawable/bg_button_gradient.xml"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/layout_activity_cadastro_tutor.xml.flat",
+        "source": "com.example.petcare.app-main-36:/layout/activity_cadastro_tutor.xml"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/color_botao_texto_azul.xml.flat",
+        "source": "com.example.petcare.app-main-36:/color/botao_texto_azul.xml"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "com.example.petcare.app-main-36:/mipmap-xxxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/layout_fragment_perfil_veterinario.xml.flat",
+        "source": "com.example.petcare.app-main-36:/layout/fragment_perfil_veterinario.xml"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/layout_fragment_configuracoes.xml.flat",
+        "source": "com.example.petcare.app-main-36:/layout/fragment_configuracoes.xml"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "com.example.petcare.app-main-36:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "com.example.petcare.app-main-36:/mipmap-xhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/drawable_bg_button_blue.xml.flat",
+        "source": "com.example.petcare.app-main-36:/drawable/bg_button_blue.xml"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/drawable_ic_delete.xml.flat",
+        "source": "com.example.petcare.app-main-36:/drawable/ic_delete.xml"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/layout_bottom_sheet_clinica.xml.flat",
+        "source": "com.example.petcare.app-main-36:/layout/bottom_sheet_clinica.xml"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/layout_activity_main.xml.flat",
+        "source": "com.example.petcare.app-main-36:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/drawable_ic_person.xml.flat",
+        "source": "com.example.petcare.app-main-36:/drawable/ic_person.xml"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/layout_fragment_chats.xml.flat",
+        "source": "com.example.petcare.app-main-36:/layout/fragment_chats.xml"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/layout_activity_cadastro_veterinario.xml.flat",
+        "source": "com.example.petcare.app-main-36:/layout/activity_cadastro_veterinario.xml"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/drawable_ic_nav_mapa.xml.flat",
+        "source": "com.example.petcare.app-main-36:/drawable/ic_nav_mapa.xml"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/layout_item_categoria_avaliacao.xml.flat",
+        "source": "com.example.petcare.app-main-36:/layout/item_categoria_avaliacao.xml"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "com.example.petcare.app-main-36:/mipmap-xxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/layout_activity_mapa.xml.flat",
+        "source": "com.example.petcare.app-main-36:/layout/activity_mapa.xml"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/drawable_bg_card_white.xml.flat",
+        "source": "com.example.petcare.app-main-36:/drawable/bg_card_white.xml"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/drawable_ic_clinica.xml.flat",
+        "source": "com.example.petcare.app-main-36:/drawable/ic_clinica.xml"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/layout_item_preco_clinica.xml.flat",
+        "source": "com.example.petcare.app-main-36:/layout/item_preco_clinica.xml"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/drawable_ic_nav_chat.xml.flat",
+        "source": "com.example.petcare.app-main-36:/drawable/ic_nav_chat.xml"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/drawable_ic_pin_base.xml.flat",
+        "source": "com.example.petcare.app-main-36:/drawable/ic_pin_base.xml"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "com.example.petcare.app-main-36:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/drawable_ic_relatos.xml.flat",
+        "source": "com.example.petcare.app-main-36:/drawable/ic_relatos.xml"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/layout_themes.xml.flat",
+        "source": "com.example.petcare.app-main-36:/layout/themes.xml"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/drawable_ic_flag.xml.flat",
+        "source": "com.example.petcare.app-main-36:/drawable/ic_flag.xml"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/drawable_ic_sino.xml.flat",
+        "source": "com.example.petcare.app-main-36:/drawable/ic_sino.xml"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/layout_item_animal_card.xml.flat",
+        "source": "com.example.petcare.app-main-36:/layout/item_animal_card.xml"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/layout_activity_home_veterinario.xml.flat",
+        "source": "com.example.petcare.app-main-36:/layout/activity_home_veterinario.xml"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/drawable_ic_tutor.xml.flat",
+        "source": "com.example.petcare.app-main-36:/drawable/ic_tutor.xml"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/drawable_ic_nav_home.xml.flat",
+        "source": "com.example.petcare.app-main-36:/drawable/ic_nav_home.xml"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/color_chip_dia_texto.xml.flat",
+        "source": "com.example.petcare.app-main-36:/color/chip_dia_texto.xml"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/layout_activity_cadastro_animal.xml.flat",
+        "source": "com.example.petcare.app-main-36:/layout/activity_cadastro_animal.xml"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/drawable_bg_button_outline.xml.flat",
+        "source": "com.example.petcare.app-main-36:/drawable/bg_button_outline.xml"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/drawable_ic_nav_config.xml.flat",
+        "source": "com.example.petcare.app-main-36:/drawable/ic_nav_config.xml"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/drawable_ic_chat.xml.flat",
+        "source": "com.example.petcare.app-main-36:/drawable/ic_chat.xml"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/drawable_ic_lista.xml.flat",
+        "source": "com.example.petcare.app-main-36:/drawable/ic_lista.xml"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/layout_activity_perfil_resumo.xml.flat",
+        "source": "com.example.petcare.app-main-36:/layout/activity_perfil_resumo.xml"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/drawable_ic_user_outline.xml.flat",
+        "source": "com.example.petcare.app-main-36:/drawable/ic_user_outline.xml"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/menu_bottom_nav_menu_vet.xml.flat",
+        "source": "com.example.petcare.app-main-36:/menu/bottom_nav_menu_vet.xml"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/drawable_bg_action_button.xml.flat",
+        "source": "com.example.petcare.app-main-36:/drawable/bg_action_button.xml"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/drawable_ic_pessoa_placeholder.xml.flat",
+        "source": "com.example.petcare.app-main-36:/drawable/ic_pessoa_placeholder.xml"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/layout_fragment_mapa.xml.flat",
+        "source": "com.example.petcare.app-main-36:/layout/fragment_mapa.xml"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/layout_item_mensagem.xml.flat",
+        "source": "com.example.petcare.app-main-36:/layout/item_mensagem.xml"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/color_botao_texto_branco.xml.flat",
+        "source": "com.example.petcare.app-main-36:/color/botao_texto_branco.xml"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/drawable_ic_vet.xml.flat",
+        "source": "com.example.petcare.app-main-36:/drawable/ic_vet.xml"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/drawable_ic_pin_paw.xml.flat",
+        "source": "com.example.petcare.app-main-36:/drawable/ic_pin_paw.xml"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/layout_activity_cadastro_escolha.xml.flat",
+        "source": "com.example.petcare.app-main-36:/layout/activity_cadastro_escolha.xml"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/layout_item_clinica_card.xml.flat",
+        "source": "com.example.petcare.app-main-36:/layout/item_clinica_card.xml"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/layout_item_integrante.xml.flat",
+        "source": "com.example.petcare.app-main-36:/layout/item_integrante.xml"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/drawable_ic_edit.xml.flat",
+        "source": "com.example.petcare.app-main-36:/drawable/ic_edit.xml"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/drawable_bg_header_diagonal.xml.flat",
+        "source": "com.example.petcare.app-main-36:/drawable/bg_header_diagonal.xml"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/menu_bottom_nav_menu.xml.flat",
+        "source": "com.example.petcare.app-main-36:/menu/bottom_nav_menu.xml"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/drawable_bg_balao_outro.xml.flat",
+        "source": "com.example.petcare.app-main-36:/drawable/bg_balao_outro.xml"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.example.petcare.app-main-36:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/layout_item_pet_resumo.xml.flat",
+        "source": "com.example.petcare.app-main-36:/layout/item_pet_resumo.xml"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.example.petcare.app-main-36:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/drawable_ic_phone.xml.flat",
+        "source": "com.example.petcare.app-main-36:/drawable/ic_phone.xml"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/layout_activity_lista_clinicas.xml.flat",
+        "source": "com.example.petcare.app-main-36:/layout/activity_lista_clinicas.xml"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/layout_item_categoria_resumo.xml.flat",
+        "source": "com.example.petcare.app-main-36:/layout/item_categoria_resumo.xml"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/drawable_ic_lock_outline.xml.flat",
+        "source": "com.example.petcare.app-main-36:/drawable/ic_lock_outline.xml"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/drawable_bg_foto_clinica.xml.flat",
+        "source": "com.example.petcare.app-main-36:/drawable/bg_foto_clinica.xml"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/drawable_ic_pets.xml.flat",
+        "source": "com.example.petcare.app-main-36:/drawable/ic_pets.xml"
+    },
+    {
+        "merged": "com.example.petcare.app-debug-34:/color_bottom_nav_color_selector.xml.flat",
+        "source": "com.example.petcare.app-main-36:/color/bottom_nav_color_selector.xml"
+    }
+]

@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/bg_card_white"
+    android:padding="16dp"
+    android:layout_marginBottom="12dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <com.google.android.material.imageview.ShapeableImageView
+            android:id="@+id/imgFotoPetCard"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_marginEnd="12dp"
+            android:background="@color/blue_light"
+            android:scaleType="centerCrop"
+            android:src="@drawable/ic_pet_placeholder"
+            app:shapeAppearanceOverlay="@style/CircleImage" />
+
+        <TextView
+            android:id="@+id/txtNomePet"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Nome do pet"
+            android:textColor="@color/blue_primary_dark"
+            android:textSize="17sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/btnEditarPet"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Editar"
+            android:drawableStart="@drawable/ic_edit"
+            android:drawablePadding="4dp"
+            android:drawableTint="@color/blue_primary"
+            android:gravity="center_vertical"
+            android:textColor="@color/blue_primary"
+            android:textSize="13sp"
+            android:padding="6dp"
+            android:clickable="true"
+            android:focusable="true" />
+
+        <TextView
+            android:id="@+id/btnExcluirPet"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:text="Excluir"
+            android:drawableStart="@drawable/ic_delete"
+            android:drawablePadding="4dp"
+            android:drawableTint="@color/red_delete"
+            android:gravity="center_vertical"
+            android:textColor="@color/red_delete"
+            android:textSize="13sp"
+            android:padding="6dp"
+            android:clickable="true"
+            android:focusable="true" />
+
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/txtEspecieRaca"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Espécie · Raça"
+        android:textColor="@color/gray_text"
+        android:textSize="14sp"
+        android:layout_marginTop="4dp" />
+
+    <TextView
+        android:id="@+id/txtPorteIdade"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Porte · Idade"
+        android:textColor="@color/gray_text"
+        android:textSize="14sp"
+        android:layout_marginTop="2dp" />
+
+    <TextView
+        android:id="@+id/txtDescricaoPet"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Descrição"
+        android:textColor="@color/black"
+        android:textSize="13sp"
+        android:layout_marginTop="8dp"
+        android:visibility="gone" />
+
+    <TextView
+        android:id="@+id/txtTutorPet"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Tutor: nome"
+        android:textColor="@color/blue_accent"
+        android:textSize="12sp"
+        android:layout_marginTop="8dp" />
+
+</LinearLayout>

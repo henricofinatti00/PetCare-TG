@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/navPerfil"
+        android:icon="@drawable/ic_nav_perfil"
+        android:title="Perfil" />
+
+    <item
+        android:id="@+id/navChats"
+        android:icon="@drawable/ic_nav_chat"
+        android:title="Chats" />
+
+    <item
+        android:id="@+id/navMapa"
+        android:icon="@drawable/ic_nav_mapa"
+        android:title="Mapa" />
+
+    <item
+        android:id="@+id/navConfiguracoes"
+        android:icon="@drawable/ic_nav_config"
+        android:title="Config." />
+
+</menu>

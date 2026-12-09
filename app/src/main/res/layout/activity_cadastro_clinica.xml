@@ -1,0 +1,358 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/blue_light">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:id="@+id/txtTituloCadastroClinica"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Cadastro de Clínica"
+            android:textColor="@color/blue_primary_dark"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="12dp" />
+
+        <com.google.android.material.tabs.TabLayout
+            android:id="@+id/tabsClinica"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:tabIndicatorColor="@color/blue_primary"
+            app:tabSelectedTextColor="@color/blue_primary"
+            app:tabTextColor="@color/gray_text" />
+
+        <!-- Aba: Dados -->
+        <LinearLayout
+            android:id="@+id/layoutDadosClinica"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+
+        <EditText
+            android:id="@+id/edtNomeClinica"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Nome da clínica"
+            android:background="@color/white"
+            android:padding="12dp"
+            android:layout_marginBottom="12dp" />
+
+        <EditText
+            android:id="@+id/edtEnderecoClinica"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Endereço (rua e bairro)"
+            android:background="@color/white"
+            android:padding="12dp"
+            android:layout_marginBottom="12dp" />
+
+        <EditText
+            android:id="@+id/edtNumeroClinica"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Número do estabelecimento (ex.: 1200 ou S/N)"
+            android:background="@color/white"
+            android:padding="12dp"
+            android:layout_marginBottom="12dp"
+            android:inputType="textCapCharacters"
+            android:maxLength="10" />
+
+        <EditText
+            android:id="@+id/edtCepClinica"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="CEP (ex: 16000-000)"
+            android:inputType="number"
+            android:background="@color/white"
+            android:padding="12dp"
+            android:layout_marginBottom="12dp" />
+
+        <EditText
+            android:id="@+id/edtTelefoneClinica"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Telefone"
+            android:digits="0123456789"
+            android:importantForAutofill="no"
+            android:inputType="number"
+            android:maxLength="9"
+            android:background="@color/white"
+            android:padding="12dp"
+            android:layout_marginBottom="12dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="6dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Horário de funcionamento"
+                android:textColor="@color/gray_text"
+                android:textSize="13sp" />
+
+            <TextView
+                android:id="@+id/btnLimparHorario"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Limpar"
+                android:textColor="@color/blue_primary"
+                android:textSize="13sp"
+                android:padding="6dp"
+                android:clickable="true"
+                android:focusable="true" />
+        </LinearLayout>
+
+        <CheckBox
+            android:id="@+id/chkAberto24h"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Aberto 24 horas"
+            android:textColor="@color/black"
+            android:layout_marginBottom="6dp" />
+
+        <LinearLayout
+            android:id="@+id/layoutHorarios"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="12dp">
+
+            <EditText
+                android:id="@+id/edtAberturaClinica"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginEnd="6dp"
+                android:hint="Abertura (00:00)"
+                android:inputType="number"
+                android:background="@color/white"
+                android:padding="12dp" />
+
+            <EditText
+                android:id="@+id/edtFechamentoClinica"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="6dp"
+                android:hint="Fechamento (23:59)"
+                android:inputType="number"
+                android:background="@color/white"
+                android:padding="12dp" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/txtDiasFuncionamento"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Dias de funcionamento"
+            android:textColor="@color/gray_text"
+            android:textSize="13sp"
+            android:layout_marginBottom="2dp" />
+
+        <com.google.android.material.chip.ChipGroup
+            android:id="@+id/chipGroupDias"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            app:chipSpacingHorizontal="6dp">
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chipSeg"
+                style="@style/ChipDia"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Seg" />
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chipTer"
+                style="@style/ChipDia"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Ter" />
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chipQua"
+                style="@style/ChipDia"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Qua" />
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chipQui"
+                style="@style/ChipDia"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Qui" />
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chipSex"
+                style="@style/ChipDia"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Sex" />
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chipSab"
+                style="@style/ChipDia"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Sáb" />
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chipDom"
+                style="@style/ChipDia"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Dom" />
+        </com.google.android.material.chip.ChipGroup>
+
+        </LinearLayout>
+
+        <!-- Aba: Preços e orçamentos -->
+        <LinearLayout
+            android:id="@+id/layoutPrecosClinica"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Cadastre os serviços e os preços da clínica. Eles aparecem para os tutores em &quot;Preços e Orçamentos&quot;. Toque em Salvar no final para gravar."
+                android:textColor="@color/gray_text"
+                android:textSize="13sp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="Adicionar serviço"
+                android:textColor="@color/blue_primary_dark"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <Spinner
+                android:id="@+id/spnCategoriaPreco"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:background="@color/white"
+                android:padding="8dp" />
+
+            <EditText
+                android:id="@+id/edtDescricaoPreco"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:background="@color/white"
+                android:hint="Serviço (ex.: Consulta clínica geral)"
+                android:importantForAutofill="no"
+                android:inputType="textCapSentences"
+                android:maxLength="200"
+                android:padding="12dp" />
+
+            <EditText
+                android:id="@+id/edtValorPreco"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:background="@color/white"
+                android:digits="0123456789.,"
+                android:hint="Valor em R$ (ex.: 120,00)"
+                android:importantForAutofill="no"
+                android:inputType="numberDecimal"
+                android:maxLength="12"
+                android:padding="12dp" />
+
+            <Button
+                android:id="@+id/btnAdicionarPreco"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/bg_button_blue"
+                android:text="Adicionar"
+                android:textColor="@color/white" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="22dp"
+                android:text="Serviços cadastrados"
+                android:textColor="@color/blue_primary_dark"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/txtSemPrecos"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="Nenhum serviço cadastrado ainda."
+                android:textColor="@color/gray_text"
+                android:textSize="14sp" />
+
+            <LinearLayout
+                android:id="@+id/containerPrecos"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical" />
+        </LinearLayout>
+
+        <!-- Aba: Integrantes (só o responsável, ao editar a clínica) -->
+        <LinearLayout
+            android:id="@+id/layoutIntegrantesClinica"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Veterinários vinculados à clínica. Ao desvincular, os atendimentos em andamento dele passam para outro integrante."
+                android:textColor="@color/gray_text"
+                android:textSize="13sp" />
+
+            <TextView
+                android:id="@+id/txtSemIntegrantes"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:text="Carregando..."
+                android:textColor="@color/gray_text"
+                android:textSize="14sp" />
+
+            <LinearLayout
+                android:id="@+id/containerIntegrantes"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnSalvarClinica"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Salvar"
+            android:textColor="@color/white"
+            android:background="@drawable/bg_button_blue" />
+
+    </LinearLayout>
+</ScrollView>

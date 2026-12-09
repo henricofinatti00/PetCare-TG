@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/blue_primary">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:id="@+id/txtNomeVetHome"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Dr(a). Nome"
+            android:textColor="@color/white"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/txtCrmvHome"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="CRMV"
+            android:textColor="@color/blue_light"
+            android:textSize="14sp"
+            android:layout_marginTop="4dp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:background="@color/blue_light"
+        android:padding="20dp">
+
+        <LinearLayout
+            android:id="@+id/cardCadastrarClinica"
+            style="@style/CardHome">
+            <TextView style="@style/CardHomeTitulo" android:text="Cadastrar Clínica"
+                android:drawableStart="@drawable/ic_clinica" android:drawablePadding="10dp"
+                android:drawableTint="@color/blue_primary_dark" android:gravity="center_vertical" />
+            <TextView style="@style/CardHomeDescricao" android:text="Adicione uma nova clínica ao PetCare" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/cardMinhasClinicas"
+            style="@style/CardHome">
+            <TextView style="@style/CardHomeTitulo" android:text="Minhas Clínicas"
+                android:drawableStart="@drawable/ic_lista" android:drawablePadding="10dp"
+                android:drawableTint="@color/blue_primary_dark" android:gravity="center_vertical" />
+            <TextView style="@style/CardHomeDescricao" android:text="Ver as clínicas que você cadastrou" />
+        </LinearLayout>
+
+    </LinearLayout>
+
+</LinearLayout>
