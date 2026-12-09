@@ -1,7 +1,7 @@
 # PetCare-TG
 Trabalho de Graduação
 
-# Para rodar programa
+# Para rodar o programa
 1 - Tenha o XAMPP instalado
 2 - Ligue o MySQL e acesse o Admin
 3 - Importe o arquivo "_petcare.sql" da raiz
